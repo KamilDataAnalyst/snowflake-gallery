@@ -12,13 +12,13 @@ No drawing, only SQL.
 
 | Flake | Author | Year |
 |---|---|---|
-| [Starry dendrite](flakes/2026/Waderlla/) | [@Waderlla](https://github.com/Waderlla) | 2026 |
+| [Starry dendrite](flakes/Waderlla/) | [@Waderlla](https://github.com/Waderlla) | 2026 |
 
 ## How it works
 
 1. Build your flake in Kod Śniegu and download the GitHub package.
 2. Fork this repository.
-3. Add your folder: `flakes/<year>/<your-github-login>/`.
+3. Add your folder: `flakes/<your-github-login>/`.
 4. Open a pull request. I review every flake and merge it into the gallery.
 
 The details are in [CONTRIBUTING.md](CONTRIBUTING.md).
@@ -27,11 +27,10 @@ The details are in [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ```
 flakes/
-  2026/
-    <github-login>/
-      flake.sql   the query
-      flake.svg   the snowflake it draws
-      README.md   title, idea and the SQL decision behind it
+  <github-login>/
+    flake.sql   the query
+    flake.svg   the snowflake it draws
+    README.md   title, idea and the SQL decision behind it
 ```
 
 Each flake belongs to its author.

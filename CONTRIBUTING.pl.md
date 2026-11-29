@@ -2,7 +2,8 @@
 
 [English](CONTRIBUTING.md) | **Polski**
 
-Dziękuję, że dołączasz do kolektywu. Jedna osoba, jeden płatek na rok.
+Dziękuję, że dołączasz do kolektywu. Jedna osoba, jeden folder, jeden płatek.
+Chcesz później wyhodować nowy? Wyślij kolejny Pull Request z tym samym folderem. Nowy płatek zastąpi stary, a stary zostanie w historii commitów.
 
 ## 1. Przygotuj pliki
 
@@ -18,8 +19,8 @@ Przed wgraniem możesz poprawić README. Najlepiej po angielsku, ale polski też
 ## 2. Otwórz Pull Request
 
 1. Kliknij **Fork** na górze tej strony, a potem **Create fork**.
-2. W swojej kopii otwórz `flakes/<rok>/` i kliknij **Add file → Upload files**.
-3. Przeciągnij tam cały folder (nie pojedyncze pliki), żeby ścieżka brzmiała `flakes/<rok>/<twój-login>/`.
+2. W swojej kopii otwórz `flakes/` i kliknij **Add file → Upload files**.
+3. Przeciągnij tam cały folder (nie pojedyncze pliki), żeby ścieżka brzmiała `flakes/<twój-login>/`.
 4. Kliknij **Commit changes**, a potem **Contribute → Open pull request**.
 5. Uzupełnij szablon i kliknij **Create pull request**.
 

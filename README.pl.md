@@ -12,13 +12,13 @@ Bez rysowania, tylko SQL.
 
 | Płatek | Autor | Rok |
 |---|---|---|
-| [Starry dendrite](flakes/2026/Waderlla/) | [@Waderlla](https://github.com/Waderlla) | 2026 |
+| [Starry dendrite](flakes/Waderlla/) | [@Waderlla](https://github.com/Waderlla) | 2026 |
 
 ## Jak to działa
 
 1. Zbuduj płatek w Kodzie Śniegu i pobierz paczkę na GitHub.
 2. Zrób fork tego repozytorium.
-3. Dodaj swój folder: `flakes/<rok>/<twój-login-github>/`.
+3. Dodaj swój folder: `flakes/<twój-login-github>/`.
 4. Otwórz Pull Request. Sprawdzam każdy płatek i dołączam go do galerii.
 
 Szczegóły są w [CONTRIBUTING.pl.md](CONTRIBUTING.pl.md).
@@ -27,11 +27,10 @@ Szczegóły są w [CONTRIBUTING.pl.md](CONTRIBUTING.pl.md).
 
 ```
 flakes/
-  2026/
-    <login-github>/
-      flake.sql   zapytanie
-      flake.svg   płatek, który z niego powstał
-      README.md   tytuł, pomysł oraz decyzja w SQL
+  <login-github>/
+    flake.sql   zapytanie
+    flake.svg   płatek, który z niego powstał
+    README.md   tytuł, pomysł oraz decyzja w SQL
 ```
 
 Każdy płatek należy do osoby, która go stworzyła.

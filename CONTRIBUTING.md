@@ -2,7 +2,8 @@
 
 **English** | [Polski](CONTRIBUTING.pl.md)
 
-Thanks for joining the collective. One person, one flake per year.
+Thanks for joining the collective. One person, one folder, one flake.
+Want to grow a new one later? Send another pull request with the same folder. The new flake replaces the old one, which stays in the commit history.
 
 ## 1. Prepare the files
 
@@ -18,8 +19,8 @@ You can edit the README before uploading. English is preferred, Polish is fine t
 ## 2. Open a pull request
 
 1. Click **Fork** at the top of this page, then **Create fork**.
-2. In your fork, open `flakes/<year>/` and click **Add file → Upload files**.
-3. Drag your whole folder there (not single files), so the path is `flakes/<year>/<your-login>/`.
+2. In your fork, open `flakes/` and click **Add file → Upload files**.
+3. Drag your whole folder there (not single files), so the path is `flakes/<your-login>/`.
 4. Click **Commit changes**, then **Contribute → Open pull request**.
 5. Fill in the template and click **Create pull request**.
 
