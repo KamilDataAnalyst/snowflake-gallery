@@ -28,9 +28,23 @@ Szczegóły są w [CONTRIBUTING.pl.md](CONTRIBUTING.pl.md).
 ```
 flakes/
   <login-github>/
+    README.md   tytuł, pomysł, decyzja w SQL, legenda oraz tabela wyniku
+    flake.svg   płatek
+    arm.svg     jedno ramię z bliska: każda gałązka to jeden wiersz wyniku
     flake.sql   zapytanie
-    flake.svg   płatek, który z niego powstał
-    README.md   tytuł, pomysł oraz decyzja w SQL
+    data.sql    tabele wejściowe, z których wyrósł płatek
 ```
+
+## Tabele wejściowe
+
+Każdy płatek wyrasta z trzech małych tabel:
+
+| Tabela | Kolumny |
+|---|---|
+| `crystal` | `id`, `part`, `type`, `position`, `length`, `angle`, `thickness`, `size` |
+| `branches` | `branch_id`, `position`, `length`, `angle` |
+| `crystals` | `branch_id`, `size`, `thickness` |
+
+Każda osoba w Kodzie Śniegu dostaje lekko inne wartości, dlatego folder każdego płatka ma własny `data.sql`.
 
 Każdy płatek należy do osoby, która go stworzyła.

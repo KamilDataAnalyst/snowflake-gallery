@@ -28,9 +28,23 @@ The details are in [CONTRIBUTING.md](CONTRIBUTING.md).
 ```
 flakes/
   <github-login>/
+    README.md   title, idea, SQL decision, legend and the result table
+    flake.svg   the snowflake
+    arm.svg     one arm up close: every branch is one result row
     flake.sql   the query
-    flake.svg   the snowflake it draws
-    README.md   title, idea and the SQL decision behind it
+    data.sql    the input tables this flake was grown from
 ```
+
+## Input tables
+
+Every flake is grown from three small tables:
+
+| Table | Columns |
+|---|---|
+| `crystal` | `id`, `part`, `type`, `position`, `length`, `angle`, `thickness`, `size` |
+| `branches` | `branch_id`, `position`, `length`, `angle` |
+| `crystals` | `branch_id`, `size`, `thickness` |
+
+Each Kod Śniegu user gets slightly different values, so every flake folder keeps its own `data.sql`.
 
 Each flake belongs to its author.

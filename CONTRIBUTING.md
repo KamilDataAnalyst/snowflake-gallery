@@ -10,9 +10,11 @@ Want to grow a new one later? Send another pull request with the same folder. Th
 In Kod Śniegu, describe your flake and click **📦 Paczka na GitHub**.
 Unzip the package into a folder named after your GitHub login. It contains:
 
-- `README.md`: title, idea and the SQL decision behind your flake
+- `README.md`: title, idea, SQL decision, legend and the result table
+- `flake.svg`: your snowflake
+- `arm.svg`: one arm up close
 - `flake.sql`: your query
-- `flake.svg`: the snowflake it draws
+- `data.sql`: the input tables your flake was grown from
 
 You can edit the README before uploading. English is preferred, Polish is fine too.
 
@@ -26,9 +28,9 @@ You can edit the README before uploading. English is preferred, Polish is fine t
 
 ## What I check before merging
 
-- The query runs in Kod Śniegu on the standard crystal tables.
-- The SVG matches the query.
-- The folder contains only your three files.
+- The query gives the same result on `data.sql`.
+- The snowflake matches the query.
+- The folder contains only the files from the package.
 - Nothing offensive in the title or description.
 
 If something needs a fix, I'll leave a comment on your pull request.

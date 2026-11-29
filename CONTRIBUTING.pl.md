@@ -10,9 +10,11 @@ Chcesz później wyhodować nowy? Wyślij kolejny Pull Request z tym samym folde
 W Kodzie Śniegu opisz swój płatek i kliknij **📦 Paczka na GitHub**.
 Rozpakuj paczkę do folderu nazwanego tak samo jak Twój login na GitHubie. W środku są:
 
-- `README.md`: tytuł, pomysł oraz decyzja w SQL, która dała ten kształt
+- `README.md`: tytuł, pomysł, decyzja w SQL, legenda oraz tabela wyniku
+- `flake.svg`: Twój płatek
+- `arm.svg`: jedno ramię z bliska
 - `flake.sql`: Twoje zapytanie
-- `flake.svg`: płatek, który z niego powstał
+- `data.sql`: tabele wejściowe, z których wyrósł płatek
 
 Przed wgraniem możesz poprawić README. Najlepiej po angielsku, ale polski też jest w porządku.
 
@@ -26,9 +28,9 @@ Przed wgraniem możesz poprawić README. Najlepiej po angielsku, ale polski też
 
 ## Co sprawdzam przed dołączeniem
 
-- Zapytanie działa w Kodzie Śniegu na standardowych tabelach kryształu.
-- Płatek SVG pasuje do zapytania.
-- W folderze są tylko Twoje trzy pliki.
+- Zapytanie daje ten sam wynik na danych z `data.sql`.
+- Płatek pasuje do zapytania.
+- W folderze są tylko pliki z paczki.
 - Tytuł oraz opis nie zawierają obraźliwych treści.
 
 Jeśli coś będzie do poprawy, zostawię komentarz pod Twoim Pull Requestem.
