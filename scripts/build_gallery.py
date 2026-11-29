@@ -1,9 +1,3 @@
-"""Rebuild the snowflake gallery sections in the README files.
-
-Every flake lives in flakes/<github-login>/<flake-name>/. The script lists them
-newest first and rewrites the part between <!-- gallery:start --> and
-<!-- gallery:end -->.
-"""
 import html
 import os
 import re
