@@ -29,6 +29,7 @@ The details are in [CONTRIBUTING.md](CONTRIBUTING.md).
 flakes/
   <github-login>/
     README.md   title, idea, SQL decision, legend and the result table
+    hero.svg    cover card with the title and key numbers
     flake.svg   the snowflake
     arm.svg     one arm up close: every branch is one result row
     flake.sql   the query

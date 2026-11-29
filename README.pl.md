@@ -29,6 +29,7 @@ Szczegóły są w [CONTRIBUTING.pl.md](CONTRIBUTING.pl.md).
 flakes/
   <login-github>/
     README.md   tytuł, pomysł, decyzja w SQL, legenda oraz tabela wyniku
+    hero.svg    karta-okładka z tytułem oraz najważniejszymi liczbami
     flake.svg   płatek
     arm.svg     jedno ramię z bliska: każda gałązka to jeden wiersz wyniku
     flake.sql   zapytanie

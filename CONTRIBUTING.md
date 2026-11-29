@@ -11,6 +11,7 @@ In Kod Śniegu, describe your flake and click **📦 Paczka na GitHub**.
 Unzip the package into a folder named after your GitHub login. It contains:
 
 - `README.md`: title, idea, SQL decision, legend and the result table
+- `hero.svg`: a cover card with the title and key numbers
 - `flake.svg`: your snowflake
 - `arm.svg`: one arm up close
 - `flake.sql`: your query
