@@ -13,12 +13,12 @@ Bez rysowania, tylko SQL.
 <!-- gallery:start -->
 ### Najnowszy płatek
 
-<a href="flakes/Waderlla/starry-dendrite/README.pl.md"><img src="flakes/Waderlla/starry-dendrite/hero.svg" width="760" alt="Gwiaździsty dendryt"></a>
+<a href="flakes/Waderlla/nested-stars/README.pl.md"><img src="flakes/Waderlla/nested-stars/hero.svg" width="760" alt="Gwiazdy w gwieździe"></a>
 
-### Wszystkie płatki (1)
+### Wszystkie płatki (2)
 
 <table>
-<tr><td align="center" valign="top" width="25%"><a href="flakes/Waderlla/starry-dendrite/README.pl.md"><img src="flakes/Waderlla/starry-dendrite/flake.svg" width="160" alt="Starry dendrite"></a><br><b>Starry dendrite</b><br><sub>Gwiaździsty dendryt</sub><br><a href="https://github.com/Waderlla">@Waderlla</a></td></tr>
+<tr><td align="center" valign="top" width="25%"><a href="flakes/Waderlla/nested-stars/README.pl.md"><img src="flakes/Waderlla/nested-stars/flake.svg" width="160" alt="Nested stars"></a><br><b>Nested stars</b><br><sub>Gwiazdy w gwieździe</sub><br><a href="https://github.com/Waderlla">@Waderlla</a></td><td align="center" valign="top" width="25%"><a href="flakes/Waderlla/starry-dendrite/README.pl.md"><img src="flakes/Waderlla/starry-dendrite/flake.svg" width="160" alt="Starry dendrite"></a><br><b>Starry dendrite</b><br><sub>Gwiaździsty dendryt</sub><br><a href="https://github.com/Waderlla">@Waderlla</a></td></tr>
 </table>
 <!-- gallery:end -->
 
