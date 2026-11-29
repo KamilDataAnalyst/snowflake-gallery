@@ -1,5 +1,7 @@
 # Snow Code Collective
 
+**English** | [Polski](README.pl.md)
+
 A community SQL project. Every query grows a unique snowflake.
 
 Each flake in this gallery started as a single `SELECT` written in [Kod Śniegu](https://olgamironczuk.pl/projekty/kod-sniegu/).
@@ -14,7 +16,7 @@ No drawing, only SQL.
 
 ## How it works
 
-1. Build your flake in Kod Śniegu and download the portfolio package.
+1. Build your flake in Kod Śniegu and download the GitHub package.
 2. Fork this repository.
 3. Add your folder: `flakes/<year>/<your-github-login>/`.
 4. Open a pull request. I review every flake and merge it into the gallery.
