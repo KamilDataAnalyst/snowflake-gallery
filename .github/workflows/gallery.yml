@@ -1,0 +1,43 @@
+name: Build gallery
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'flakes/**'
+      - 'scripts/build_gallery.py'
+      - '.github/workflows/gallery.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: gallery
+  cancel-in-progress: false
+
+jobs:
+  gallery:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Rebuild gallery sections
+        run: python scripts/build_gallery.py
+
+      - name: Commit changes
+        run: |
+          if git diff --quiet; then
+            echo "Gallery is up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Update gallery"
+          git push
