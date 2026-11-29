@@ -8,6 +8,6 @@
 
 ## Checklist / Lista kontrolna
 
-- [ ] My folder is `flakes/<year>/<my-github-login>/` / Mój folder to `flakes/<rok>/<mój-login>/`
+- [ ] My folder is `flakes/<my-github-login>/` / Mój folder to `flakes/<mój-login>/`
 - [ ] It contains `flake.sql`, `flake.svg` and `README.md` / Zawiera `flake.sql`, `flake.svg` oraz `README.md`
 - [ ] The query runs in Kod Śniegu / Zapytanie działa w Kodzie Śniegu
