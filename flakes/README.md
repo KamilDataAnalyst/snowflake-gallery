@@ -1,8 +1,8 @@
 # Flakes
 
-Every folder here is one flake. The folder name is the author's GitHub login.
+Every author has one folder named after their GitHub login, with up to 3 flakes inside, one folder per flake.
 
-Każdy folder to jeden płatek. Nazwa folderu to login autora na GitHubie.
+Każdy autor ma jeden folder nazwany swoim loginem na GitHubie, a w nim do 3 płatków, każdy we własnym folderze.
 
 <!-- gallery:start -->
 ### Newest flake · Najnowszy płatek
