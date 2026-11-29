@@ -1,23 +1,13 @@
 # Starry dendrite
 
-<table>
-<tr>
-<td width="340" valign="top">
-<img src="flake.svg" alt="Snowflake generated from a SQL query result" width="320">
-</td>
-<td valign="top">
+![Cover card: the snowflake with its title and key numbers](hero.svg)
 
-**Idea:** I wanted it to look like a real ice crystal, with branches at 60° and irregular feathering.
+## At a glance
 
-**SQL decision:** A recursive CTE generates 28 branches, a small custom random number generator adds irregularity and the AVG() OVER window function smooths the outline.
-
-**SQL techniques:** 9× SELECT · WHERE · 4× ORDER BY · 4× CASE · 3× aggregates · JOIN · 5× CTE · 3× window functions · 3× UNION
-
-**Shape:** 6 arms · 30 branches per arm · average angle 60° · 9 crystals
-
-</td>
-</tr>
-</table>
+- **Idea:** I wanted it to look like a real ice crystal, with branches at 60° and irregular feathering.
+- **SQL decision:** A recursive CTE generates 28 branches, a small custom random number generator adds irregularity and the AVG() OVER window function smooths the outline.
+- **SQL techniques:** 9× SELECT · WHERE · 4× ORDER BY · 4× CASE · 3× aggregates · JOIN · 5× CTE · 3× window functions · 3× UNION
+- **Shape:** 6 arms · 30 branches per arm · average angle 60° · 9 crystals
 
 ## The arm up close
 
@@ -83,6 +73,9 @@ ORDER BY position;
 
 ## Result
 
+<details>
+<summary>Show the result table (30 rows)</summary>
+
 | position | length | angle | thickness | size |
 | --- | --- | --- | --- | --- |
 | 7 | 0 | 60 | 1.5 | 6 |
@@ -116,6 +109,8 @@ ORDER BY position;
 | 93 | 2.7 | 60 | 0.7 | 0 |
 | 97 | 0 | 60 | 1.5 | 4.5 |
 
+</details>
+
 ## Input data
 
 `data.sql` creates the three crystal tables (`crystal`, `branches`, `crystals`) exactly as they were for this flake.
@@ -127,6 +122,13 @@ To reproduce the result with [SQLite](https://sqlite.org/):
 sqlite3 flake.db < data.sql
 sqlite3 -header -column flake.db < flake.sql
 ```
+
+<details>
+<summary>Full-size snowflake</summary>
+
+![Snowflake generated from a SQL query result](flake.svg)
+
+</details>
 
 ---
 
