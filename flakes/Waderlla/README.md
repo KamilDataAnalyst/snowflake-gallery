@@ -115,30 +115,27 @@ ORDER BY position;
 
 ## Input data
 
-`data.sql` creates the three crystal tables (`crystal`, `branches`, `crystals`) exactly as they were for this flake.
-Every Kod Śniegu user gets slightly different values, so each flake keeps its own copy.
-
-The input tables:
+The three crystal tables this flake grew from. Every Kod Śniegu user gets slightly different values, so each flake keeps its own copy.
 
 <details>
 <summary>crystal (14 rows)</summary>
 
 | id | part | type | position | length | angle | thickness | size |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | crystal_01 | needle | 13 | 9 | 61 | 1 | 0 |
-| 2 | crystal_02 | branch | 19 | 21 | 41 | 2 | 0 |
-| 3 | crystal_03 | plate | 24 | 5 | 47 | 1.5 | 4 |
-| 4 | crystal_04 | branch | 33 | 37 | 39 | 2.5 | 0 |
-| 5 | crystal_05 | needle | 36 | 16 | 32 | 1 | 0 |
-| 6 | crystal_06 | star | 44 | 35 | 58 | 2 | 3 |
-| 7 | crystal_07 | branch | 48 | 40 | 37 | 2.5 | 0 |
-| 8 | crystal_08 | plate | 57 | 9 | 48 | 1.5 | 5 |
-| 9 | crystal_09 | needle | 62 | 19 | 25 | 1 | 0 |
-| 10 | crystal_10 | branch | 70 | 40 | 45 | 2 | 2 |
-| 11 | crystal_11 | star | 73 | 19 | 59 | 1.5 | 4 |
-| 12 | crystal_12 | needle | 81 | 11 | 36 | 1 | 0 |
-| 13 | crystal_13 | branch | 84 | 16 | 52 | 1.5 | 2 |
-| 14 | crystal_14 | plate | 92 | 4 | 54 | 1 | 3 |
+| 1 | crystal_01 | needle | 10 | 9 | 63 | 1 | 0 |
+| 2 | crystal_02 | branch | 17 | 26 | 47 | 2 | 0 |
+| 3 | crystal_03 | plate | 23 | 7 | 49 | 1.5 | 4 |
+| 4 | crystal_04 | branch | 31 | 45 | 40 | 2.5 | 0 |
+| 5 | crystal_05 | needle | 36 | 12 | 31 | 1 | 0 |
+| 6 | crystal_06 | star | 45 | 37 | 54 | 2 | 3 |
+| 7 | crystal_07 | branch | 49 | 46 | 39 | 2.5 | 0 |
+| 8 | crystal_08 | plate | 57 | 7 | 46 | 1.5 | 5 |
+| 9 | crystal_09 | needle | 63 | 18 | 21 | 1 | 0 |
+| 10 | crystal_10 | branch | 69 | 39 | 43 | 2 | 2 |
+| 11 | crystal_11 | star | 74 | 22 | 56 | 1.5 | 4 |
+| 12 | crystal_12 | needle | 78 | 11 | 37 | 1 | 0 |
+| 13 | crystal_13 | branch | 85 | 14 | 49 | 1.5 | 2 |
+| 14 | crystal_14 | plate | 90 | 5 | 53 | 1 | 3 |
 
 </details>
 
@@ -147,14 +144,14 @@ The input tables:
 
 | branch_id | position | length | angle |
 | --- | --- | --- | --- |
-| 1 | 16 | 22 | 55 |
-| 2 | 25 | 36 | 48 |
-| 3 | 35 | 29 | 53 |
-| 4 | 45 | 34 | 39 |
-| 5 | 54 | 27 | 43 |
-| 6 | 65 | 23 | 56 |
-| 7 | 74 | 16 | 39 |
-| 8 | 85 | 10 | 45 |
+| 1 | 17 | 22 | 60 |
+| 2 | 26 | 28 | 43 |
+| 3 | 34 | 28 | 46 |
+| 4 | 45 | 45 | 41 |
+| 5 | 57 | 32 | 49 |
+| 6 | 65 | 24 | 55 |
+| 7 | 75 | 19 | 39 |
+| 8 | 86 | 9 | 50 |
 
 </details>
 
@@ -172,12 +169,7 @@ The input tables:
 
 </details>
 
-To reproduce the result with [SQLite](https://sqlite.org/):
-
-```bash
-sqlite3 flake.db < data.sql
-sqlite3 -header -column flake.db < flake.sql
-```
+`data.sql` contains these tables as SQL, ready to load into any database.
 
 <details>
 <summary>Full-size snowflake</summary>
