@@ -7,7 +7,7 @@
 ## W skrócie
 
 - **Autor:** [@Waderlla](https://github.com/Waderlla)
-- **Pomysł:** Chciałam trzech sześcioramiennych gwiazd, jedna w drugiej, a na końcu każdego ramienia paproci.
+- **Pomysł:** Chciałam, żeby płatek tworzyły trzy sześcioramienne gwiazdy, jedna w drugiej, a na końcu każdego ramienia rosła paproć.
 - **Decyzja w SQL:** Rekurencyjne CTE ustawia gwiazdy co 12 jednostek, a każda gałązka jest dokładnie tak długa jak jej pozycja, więc szpice sąsiednich ramion się spotykają. Podzapytanie zaczyna paproć tuż za ostatnią gwiazdą.
 - **Techniki SQL:** 10× SELECT · 2× WHERE · ORDER BY · CASE · 3× agregacje · 3× CTE · podzapytania · 5× UNION
 - **Kształt:** 6 ramion · gałązki na ramieniu: 9 · średni kąt 46° · kryształki: 4
