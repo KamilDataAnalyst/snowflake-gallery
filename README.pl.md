@@ -11,7 +11,15 @@ Bez rysowania, tylko SQL.
 ## Galeria
 
 <!-- gallery:start -->
-Nie ma jeszcze płatków. Twój może być pierwszy.
+### Najnowszy płatek
+
+<a href="flakes/Waderlla/starry-dendrite/README.pl.md"><img src="flakes/Waderlla/starry-dendrite/hero.svg" width="760" alt="Gwiaździsty dendryt"></a>
+
+### Wszystkie płatki (1)
+
+<table>
+<tr><td align="center" valign="top" width="25%"><a href="flakes/Waderlla/starry-dendrite/README.pl.md"><img src="flakes/Waderlla/starry-dendrite/flake.svg" width="160" alt="Starry dendrite"></a><br><b>Starry dendrite</b><br><sub>Gwiaździsty dendryt</sub><br><a href="https://github.com/Waderlla">@Waderlla</a></td></tr>
+</table>
 <!-- gallery:end -->
 
 Galeria aktualizuje się sama po każdym przyjętym Pull Requeście.
