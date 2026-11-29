@@ -28,7 +28,7 @@ Galeria aktualizuje się sama po każdym przyjętym Pull Requeście.
 
 1. Zbuduj płatek w Kodzie Śniegu i pobierz paczkę na GitHub.
 2. Zrób fork tego repozytorium.
-3. Dodaj swój folder: `flakes/<twój-login-github>/`.
+3. Dodaj folder płatka: `flakes/<twój-login-github>/<nazwa-płatka>/`. Możesz mieć do 3 płatków.
 4. Otwórz Pull Request. Sprawdzam każdy płatek i dołączam go do galerii.
 
 Szczegóły są w [CONTRIBUTING.pl.md](CONTRIBUTING.pl.md).
@@ -38,13 +38,14 @@ Szczegóły są w [CONTRIBUTING.pl.md](CONTRIBUTING.pl.md).
 ```
 flakes/
   <login-github>/
-    README.md      tytuł, pomysł, decyzja w SQL, legenda oraz tabela wyniku (po angielsku)
-    README.pl.md   to samo po polsku
-    hero.svg       karta-okładka z tytułem oraz najważniejszymi liczbami
-    flake.svg      płatek
-    arm.svg        jedno ramię z bliska: każda gałązka to jeden wiersz wyniku
-    flake.sql      zapytanie
-    data.sql       tabele wejściowe, z których wyrósł płatek
+    <nazwa-płatka>/
+      README.md      tytuł, pomysł, decyzja w SQL, legenda oraz tabela wyniku (po angielsku)
+      README.pl.md   to samo po polsku
+      hero.svg       karta-okładka z tytułem oraz najważniejszymi liczbami
+      flake.svg      płatek
+      arm.svg        jedno ramię z bliska: każda gałązka to jeden wiersz wyniku
+      flake.sql      zapytanie
+      data.sql       tabele wejściowe, z których wyrósł płatek
 ```
 
 ## Tabele wejściowe

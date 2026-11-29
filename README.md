@@ -28,7 +28,7 @@ The gallery updates itself after every merged pull request.
 
 1. Build your flake in Kod Śniegu and download the GitHub package.
 2. Fork this repository.
-3. Add your folder: `flakes/<your-github-login>/`.
+3. Add your flake folder: `flakes/<your-github-login>/<flake-name>/`. You can have up to 3 flakes.
 4. Open a pull request. I review every flake and merge it into the gallery.
 
 The details are in [CONTRIBUTING.md](CONTRIBUTING.md).
@@ -38,13 +38,14 @@ The details are in [CONTRIBUTING.md](CONTRIBUTING.md).
 ```
 flakes/
   <github-login>/
-    README.md      title, idea, SQL decision, legend and the result table
-    README.pl.md   the same in Polish
-    hero.svg       cover card with the title and key numbers
-    flake.svg      the snowflake
-    arm.svg        one arm up close: every branch is one result row
-    flake.sql      the query
-    data.sql       the input tables this flake was grown from
+    <flake-name>/
+      README.md      title, idea, SQL decision, legend and the result table
+      README.pl.md   the same in Polish
+      hero.svg       cover card with the title and key numbers
+      flake.svg      the snowflake
+      arm.svg        one arm up close: every branch is one result row
+      flake.sql      the query
+      data.sql       the input tables this flake was grown from
 ```
 
 ## Input tables
