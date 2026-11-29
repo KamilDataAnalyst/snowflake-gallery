@@ -24,7 +24,7 @@ Przed wgraniem możesz poprawić README. Najlepiej po angielsku, ale polski też
 2. W swojej kopii otwórz `flakes/` i kliknij **Add file → Upload files**.
 3. Przeciągnij tam cały folder (nie pojedyncze pliki), żeby ścieżka brzmiała `flakes/<twój-login>/`.
 4. Kliknij **Commit changes**, a potem **Contribute → Open pull request**.
-5. Uzupełnij szablon i kliknij **Create pull request**.
+5. Kliknij **Create pull request**. Nic nie musisz wpisywać: Twoje README już opisuje płatek. Jeśli chcesz, możesz dopisać kilka słów od siebie.
 
 ## Co sprawdzam przed dołączeniem
 

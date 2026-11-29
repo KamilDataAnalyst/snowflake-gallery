@@ -24,7 +24,7 @@ You can edit the README before uploading. English is preferred, Polish is fine t
 2. In your fork, open `flakes/` and click **Add file → Upload files**.
 3. Drag your whole folder there (not single files), so the path is `flakes/<your-login>/`.
 4. Click **Commit changes**, then **Contribute → Open pull request**.
-5. Fill in the template and click **Create pull request**.
+5. Click **Create pull request**. There is nothing to fill in: your README already describes the flake. You can add a few words of your own if you like.
 
 ## What I check before merging
 
