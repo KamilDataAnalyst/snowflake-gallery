@@ -7,8 +7,8 @@ Want to grow a new one later? Send another pull request with the same folder. Th
 
 ## 1. Prepare the files
 
-In Kod Śniegu, describe your flake and click **📦 Paczka na GitHub**.
-Unzip the package into a folder named after your GitHub login. It contains:
+In Kod Śniegu, describe your flake, enter your GitHub login and click **📦 GitHub package**.
+Unzip the package. Inside is a ready folder named after your login. It contains:
 
 - `README.md` and `README.pl.md`: title, idea, SQL decision, legend and the result table, in English and Polish
 - `hero.svg`: a cover card with the title and key numbers

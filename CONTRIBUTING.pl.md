@@ -7,8 +7,8 @@ Chcesz później wyhodować nowy? Wyślij kolejny Pull Request z tym samym folde
 
 ## 1. Przygotuj pliki
 
-W Kodzie Śniegu opisz swój płatek i kliknij **📦 Paczka na GitHub**.
-Rozpakuj paczkę do folderu nazwanego tak samo jak Twój login na GitHubie. W środku są:
+W Kodzie Śniegu opisz swój płatek, wpisz swój login na GitHubie i kliknij **📦 Paczka na GitHub**.
+Rozpakuj paczkę. W środku jest gotowy folder nazwany Twoim loginem, a w nim:
 
 - `README.md` oraz `README.pl.md`: tytuł, pomysł, decyzja w SQL, legenda oraz tabela wyniku, po angielsku i po polsku
 - `hero.svg`: karta-okładka z tytułem oraz najważniejszymi liczbami

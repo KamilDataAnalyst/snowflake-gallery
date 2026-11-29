@@ -10,9 +10,19 @@ Bez rysowania, tylko SQL.
 
 ## Galeria
 
-| Płatek | Autor | Rok |
-|---|---|---|
-| [Starry dendrite](flakes/Waderlla/) | [@Waderlla](https://github.com/Waderlla) | 2026 |
+<!-- gallery:start -->
+### Najnowszy płatek
+
+<a href="flakes/Waderlla/README.pl.md"><img src="flakes/Waderlla/hero.svg" width="760" alt="Gwiaździsty dendryt"></a>
+
+### Wszystkie płatki (1)
+
+<table>
+<tr><td align="center" valign="top" width="25%"><a href="flakes/Waderlla/README.pl.md"><img src="flakes/Waderlla/flake.svg" width="160" alt="Gwiaździsty dendryt"></a><br><b>Gwiaździsty dendryt</b><br><a href="https://github.com/Waderlla">@Waderlla</a></td></tr>
+</table>
+<!-- gallery:end -->
+
+Galeria aktualizuje się sama po każdym przyjętym Pull Requeście.
 
 ## Jak to działa
 
