@@ -10,7 +10,7 @@ Chcesz później wyhodować nowy? Wyślij kolejny Pull Request z tym samym folde
 W Kodzie Śniegu opisz swój płatek i kliknij **📦 Paczka na GitHub**.
 Rozpakuj paczkę do folderu nazwanego tak samo jak Twój login na GitHubie. W środku są:
 
-- `README.md`: tytuł, pomysł, decyzja w SQL, legenda oraz tabela wyniku
+- `README.md` oraz `README.pl.md`: tytuł, pomysł, decyzja w SQL, legenda oraz tabela wyniku, po angielsku i po polsku
 - `hero.svg`: karta-okładka z tytułem oraz najważniejszymi liczbami
 - `flake.svg`: Twój płatek
 - `arm.svg`: jedno ramię z bliska
