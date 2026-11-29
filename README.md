@@ -11,15 +11,7 @@ No drawing, only SQL.
 ## Gallery
 
 <!-- gallery:start -->
-### Newest flake
-
-<a href="flakes/Waderlla/"><img src="flakes/Waderlla/hero.svg" width="760" alt="Starry dendrite"></a>
-
-### All flakes (1)
-
-<table>
-<tr><td align="center" valign="top" width="25%"><a href="flakes/Waderlla/"><img src="flakes/Waderlla/flake.svg" width="160" alt="Starry dendrite"></a><br><b>Starry dendrite</b><br><a href="https://github.com/Waderlla">@Waderlla</a></td></tr>
-</table>
+No flakes yet. Yours can be the first one.
 <!-- gallery:end -->
 
 The gallery updates itself after every merged pull request.
