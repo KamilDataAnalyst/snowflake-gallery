@@ -1,5 +1,7 @@
 # Starry dendrite
 
+**English** | [Polski](README.pl.md)
+
 ![Cover card: the snowflake with its title and key numbers](hero.svg)
 
 ## At a glance
