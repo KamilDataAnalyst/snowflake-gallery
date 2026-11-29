@@ -1,12 +1,23 @@
 # Starry dendrite
 
-![Snowflake generated from a SQL query result](flake.svg)
+<table>
+<tr>
+<td width="340" valign="top">
+<img src="flake.svg" alt="Snowflake generated from a SQL query result" width="320">
+</td>
+<td valign="top">
 
 **Idea:** I wanted it to look like a real ice crystal, with branches at 60° and irregular feathering.
 
 **SQL decision:** A recursive CTE generates 28 branches, a small custom random number generator adds irregularity and the AVG() OVER window function smooths the outline.
 
-SQL techniques: 9× SELECT · WHERE · 4× ORDER BY · 4× CASE · 3× aggregates · JOIN · 5× CTE · 3× window functions · 3× UNION.
+**SQL techniques:** 9× SELECT · WHERE · 4× ORDER BY · 4× CASE · 3× aggregates · JOIN · 5× CTE · 3× window functions · 3× UNION
+
+**Shape:** 6 arms · 30 branches per arm · average angle 60° · 9 crystals
+
+</td>
+</tr>
+</table>
 
 ## The arm up close
 
@@ -22,8 +33,6 @@ Every branch is one row of the result. The numbers under the arm are `position`,
 - Angle ← `angle`
 - Thickness ← `thickness`
 - Crystal at the tip ← `size`
-
-Shape: 6 arms · 30 branches per arm · average angle 60° · 9 crystals.
 
 ## Query
 
